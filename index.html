@@ -364,13 +364,14 @@
           </div>
         </div>
 
-        <div class="terminal" role="img" aria-label="Illustration: a terminal showing an infrastructure plan for an engagement with Snyde — a production-ready platform with CI/CD, observability, autoscaling and a cost-optimized setup.">
+        <div class="terminal" role="img" aria-label="Illustration: a terminal running terraform plan for a new production platform — a production-ready platform with CI/CD, observability, autoscaling and a cost-optimized setup.">
           <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span class="title">~/your-platform — plan</span></div>
-<div class="term-body" aria-hidden="true"><span class="t-prompt">$</span> snyde plan --env=production
+<div class="term-body" aria-hidden="true"><span class="t-prompt">$</span> terraform plan -var-file=production.tfvars
 
 <span class="t-muted">Refreshing state... done</span>
-<span class="t-muted">Snyde will perform the following actions:</span>
+<span class="t-muted">Terraform will perform the following actions:</span>
 
+  <span class="t-muted"># platform.production will be created</span>
   <span class="t-add">+</span> <span class="t-key">resource</span> "platform" "production" {
       <span class="t-add">+</span> cloud          = "aws | gcp | azure"
       <span class="t-add">+</span> provisioning   = "terraform"
